@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Primeiro Acesso{% endblock %}
+{% block content %}
+<div class="auth-wrapper">
+	<div class="auth-card">
+		<h2>Primeiro Acesso - Trocar Senha</h2>
+		<form method="POST" class="auth-form">
+			<input type="password" name="senha" placeholder="Nova senha" required>
+			<input type="password" name="senha_confirma" placeholder="Confirme a senha" required>
+			<button type="submit" class="btn-primary">Confirmar</button>
+		</form>
+	</div>
+</div>
+{% endblock %}
